@@ -29,4 +29,4 @@ Technology	Description
 Python	Programming Language
 FastAPI	Web framework for building APIs
 Educhain	AI Education toolkit for content generation
-Gemini (Google)	Language model for LLM tasks via LangChai
+Gemini (Google)	Language model for LLM tasks via LangChain
