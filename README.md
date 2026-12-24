@@ -1,4 +1,4 @@
-# MCP-server-using-fastAP
+# MCP-server-using-fastAPI
 # Educhain FastAPI App 
 MCP Server – EduChain-powered Content Generation API
 This project is a Modular Content Provider (MCP) Server built with FastAPI and powered by Educhain and Gemini 2.0 Flash (Google Generative AI). It provides APIs for generating:
